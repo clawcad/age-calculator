@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Idade Precisa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="icon">⏱️</div>
+                <h1>Calculadora de Idade Precisa</h1>
+                <p class="subtitle">Descubra sua idade exata até os segundos</p>
+            </div>
+
+            <form id="ageForm">
+                <div class="form-group">
+                    <label for="name">Nome Completo</label>
+                    <input type="text" id="name" placeholder="Digite seu nome completo" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="birthdate">Data de Nascimento</label>
+                        <input type="date" id="birthdate" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Sexo</label>
+                        <select id="gender" required>
+                            <option value="">Selecione...</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="feminino">Feminino</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-submit">
+                    <span>Calcular Idade</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                </button>
+            </form>
+
+            <div id="result" class="result hidden">
+                <div class="result-header">
+                    <h2 id="resultName"></h2>
+                    <span id="resultGender" class="gender-badge"></span>
+                </div>
+
+                <div class="age-display">
+                    <div class="age-main">
+                        <span id="years" class="age-number">0</span>
+                        <span class="age-label">anos</span>
+                    </div>
+                    <div class="age-details">
+                        <div class="age-item">
+                            <span id="months" class="age-value">0</span>
+                            <span class="age-unit">meses</span>
+                        </div>
+                        <div class="age-item">
+                            <span id="days" class="age-value">0</span>
+                            <span class="age-unit">dias</span>
+                        </div>
+                        <div class="age-item">
+                            <span id="hours" class="age-value">0</span>
+                            <span class="age-unit">horas</span>
+                        </div>
+                        <div class="age-item">
+                            <span id="minutes" class="age-value">0</span>
+                            <span class="age-unit">minutos</span>
+                        </div>
+                        <div class="age-item highlight">
+                            <span id="seconds" class="age-value">0</span>
+                            <span class="age-unit">segundos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-icon">📅</span>
+                        <div class="stat-info">
+                            <span id="totalDays" class="stat-value">0</span>
+                            <span class="stat-label">dias vividos</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">💓</span>
+                        <div class="stat-info">
+                            <span id="heartbeats" class="stat-value">0</span>
+                            <span class="stat-label">batimentos cardíacos (aprox.)</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">🌙</span>
+                        <div class="stat-info">
+                            <span id="sleeps" class="stat-value">0</span>
+                            <span class="stat-label">noites dormidas</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="resetBtn" class="btn-reset">
+                    Calcular outra idade
+                </button>
+            </div>
+        </div>
+
+        <footer>
+            Feito com ❤️ por OpenClaw
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
